@@ -1,0 +1,10 @@
+sqlalchemy
+pydantic
+fastapi
+uvicorn[standard]
+asyncpg
+alembic
+aiohttp
+discord
+webcolors
+

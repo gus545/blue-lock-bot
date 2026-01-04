@@ -1,0 +1,20 @@
+# .dockerignore
+
+# Ignore the database folder (Fixes your permission error)
+pgdata/
+
+# Ignore virtual environments
+venv/
+.venv/
+
+# Ignore git history
+.git/
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore environment variables (Safety)
+.env
+
+.pyest_cache/
